@@ -17,3 +17,6 @@ jobs:
 
       - name: Print Success Message
         run: echo "My first workflow executed successfully."
+
+      - name: Test Failure
+  run: exit 1
