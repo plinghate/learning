@@ -12,3 +12,7 @@ jobs:
         run: echo "application is $APP_NAME"
       - name: print environment
         run: echo "environment is $ENVIRONMENT"
+      - name: print both variables
+        run: |
+          echo "application name : $APP_NAME"
+          echo "Deployment Environment: $ENVIRONMENT"
