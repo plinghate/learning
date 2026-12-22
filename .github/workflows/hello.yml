@@ -1,0 +1,19 @@
+name: My Test GitHub Actions Workflow
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  hello-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Welcome Message
+        run: echo "Hello Pankaj!"
+
+      - name: Print GitHub Actions Message
+        run: echo "Welcome to GitHub Actions."
+
+      - name: Print Success Message
+        run: echo "My first workflow executed successfully."
