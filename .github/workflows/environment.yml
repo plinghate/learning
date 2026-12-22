@@ -1,1 +1,14 @@
-
+name: Environment variable demo
+on: 
+  workflow_dispatch: 
+env:
+  APP_NAME: employee-service
+  ENVIRONMENT: development
+jobs:
+  environment-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print application name
+        run: echo "application is $APP_NAME"
+      - name: print environment
+        run: echo "environment is $ENVIRONMENT"
