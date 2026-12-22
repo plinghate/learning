@@ -1,0 +1,37 @@
+name: Linux Commands Demo
+
+on:
+  workflow_dispatch:
+
+jobs:
+
+  linux-demo:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Check Current Directory
+        run: pwd
+
+      - name: List Files
+        run: ls -la
+
+      - name: Check Operating System
+        run: uname -a
+
+      - name: Check Disk Space
+        run: df -h
+
+      - name: Check Memory
+        run: free -h
+
+      - name: Create Directory
+        run: mkdir -p demo-folder
+
+      - name: Create File
+        run: |
+          echo "Learning GitHub Actions" > demo-folder/test.txt
+          cat demo-folder/test.txt
+
+      - name: Display Directory Contents
+        run: ls -la demo-folder
