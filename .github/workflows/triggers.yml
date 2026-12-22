@@ -1,0 +1,33 @@
+name: GitHub Actions Triggers
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+
+  trigger-demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Trigger Information
+        run: echo "Workflow started"
+
+      - name: Show Event Name
+        run: echo "Event is ${{ github.event_name }}"
+
+      - name: Show Branch
+        run: echo "Branch reference is ${{ github.ref }}"
+
+      - name: Show Repository
+        run: echo "Repository is ${{ github.repository }}"
+
+      - name: Show Username
+        run: echo "Triggered by ${{ github.actor }}"
